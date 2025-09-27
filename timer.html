@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stopwatch</title>
+  <link rel="stylesheet" href="timer.css" />
+</head>
+<body>
+  <main class="wrap">
+    <section class="card" aria-label="Stopwatch">
+      <h1 class="title">Stopwatch</h1>
+
+      
+      <div class="display" id="display" aria-live="polite" aria-atomic="true">
+        00:00.00
+      </div>
+
+      
+      <div class="status">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="label" id="status-label">Idle</span>
+      </div>
+
+      
+      <div class="controls">
+        <button id="start" class="btn primary" type="button" aria-label="Start">Start</button>
+        <button id="stop"  class="btn danger"  type="button" aria-label="Stop">Stop</button>
+        <button id="reset" class="btn ghost"   type="button" aria-label="Reset">Reset</button>
+        <button id="lap"   class="btn ghost"   type="button" aria-label="Lap">Lap</button>
+      </div>
+
+      
+      <ul class="laps" id="laps" aria-label="Lap times">
+        
+        
+      </ul>
+    </section>
+  </main>
+  <script src="timer.js"></script>
+</body>
+</html>
